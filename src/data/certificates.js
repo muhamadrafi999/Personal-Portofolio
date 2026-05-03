@@ -1,26 +1,31 @@
+import htmlCss from '../assets/certificates/dicoding_HTML-CSS.png';
+import javascript from '../assets/certificates/dicoding_JavaScript.png';
+import k3 from '../assets/certificates/E-Learning K3.png';
+import igdx from '../assets/certificates/E-Sertifikat_IGDX.png';
+
 export const certificates = [
   {
     id: 1,
     title: "Dasar Pemrograman Web",
     issuer: "Dicoding",
-    image: "/src/assets/certificates/dicoding_HTML-CSS.png",
+    image: htmlCss,
   },
   {
     id: 2,
     title: "Dasar JavaScript",
     issuer: "Dicoding",
-    image: "/src/assets/certificates/dicoding_JavaScript.png",
+    image: javascript,
   },
   {
     id: 3,
     title: "Sertifikat K3",
     issuer: "Pembelajaran Keselamatan Kerja",
-    image: "/src/assets/certificates/E-Learning K3.png",
+    image: k3,
   },
   {
     id: 4,
     title: "IGDX",
     issuer: "Kominfo",
-    image: "/src/assets/certificates/E-Sertifikat_IGDX.png",
+    image: igdx,
   },
 ];
